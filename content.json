@@ -1,6 +1,6 @@
 {
- "rev": 21,
- "updated": "2026-12-28T13:00:18.796Z",
+ "rev": 22,
+ "updated": "2026-12-28T13:06:21.350Z",
  "categories": [
   {
    "id": "bedroom",
@@ -41,16 +41,6 @@
    ]
   },
   {
-   "id": "b3",
-   "n": "غرفة نوم رمادي مطفي",
-   "d": "سرير ١٨٠ + دولاب + تسريحة، تشطيب مطفي.",
-   "cat": "bedroom",
-   "tag": "غرف نوم",
-   "imgs": [
-    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-3.jpg"
-   ]
-  },
-  {
    "id": "b4",
    "n": "سرير كينج منجّد",
    "d": "سرير ١٨٠ منجّد بدفّات عالية + ٢ كومودينو.",
@@ -58,6 +48,16 @@
    "tag": "غرف نوم",
    "imgs": [
     "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-4.jpg"
+   ]
+  },
+  {
+   "id": "b3",
+   "n": "غرفة نوم رمادي مطفي",
+   "d": "سرير ١٨٠ + دولاب + تسريحة، تشطيب مطفي.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-3.jpg"
    ]
   },
   {
