@@ -1,5 +1,5 @@
 {
- "rev": 5,
+ "rev": 6,
  "updated": "2026-12-28T12:49:48.791Z",
  "categories": [
   {
@@ -281,11 +281,5 @@
    "cap": "ورشة المحبة للأثاث"
   }
  ],
- "videos": [
-  {
-   "src": "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/v/my79xiwrvpp3r.mp4",
-   "poster": "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my79xiwrvpp3r.jpg",
-   "title": "جولة سريعة في معرض المحبة"
-  }
- ]
+ "videos": []
 }
