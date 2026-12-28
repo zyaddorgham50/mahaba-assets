@@ -1,6 +1,6 @@
 {
- "rev": 16,
- "updated": "2026-12-28T12:55:29.155Z",
+ "rev": 17,
+ "updated": "2026-12-28T12:59:36.221Z",
  "categories": [
   {
    "id": "bedroom",
@@ -20,6 +20,18 @@
   }
  ],
  "products": [
+  {
+   "id": "pmy7aavfhzyrug",
+   "n": "تجربة - غرفة نوم أطفال",
+   "d": "سرير دورين + مكتب مذاكرة + دولاب، خشب زان.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7aal4h0hhon.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7aam7wmlpt4.jpg"
+   ],
+   "video": "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/v/my7aatdm4aqdc.mp4"
+  },
   {
    "id": "b1",
    "n": "غرفة نوم كلاسيك كاملة",
