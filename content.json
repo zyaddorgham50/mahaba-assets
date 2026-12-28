@@ -1,6 +1,6 @@
 {
- "rev": 4,
- "updated": "2026-12-28T12:49:15.824Z",
+ "rev": 5,
+ "updated": "2026-12-28T12:49:48.791Z",
  "categories": [
   {
    "id": "bedroom",
@@ -20,19 +20,6 @@
   }
  ],
  "products": [
-  {
-   "id": "pmy79vybwuh1e1",
-   "n": "تجربة - غرفة نوم أطفال كاملة",
-   "d": "سرير دورين + مكتب مذاكرة + دولاب. تجربة للتأكد ان الاضافة بتشتغل.",
-   "cat": "bedroom",
-   "tag": "غرف نوم",
-   "imgs": [
-    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my79v6qoj5qy6.jpg",
-    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my79vklmf208h.jpg"
-   ],
-   "more": "المقاس 180 - الخامة خشب زان",
-   "video": "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/v/my79vwc56j7ow.mp4"
-  },
   {
    "id": "b1",
    "n": "غرفة نوم كلاسيك كاملة",
