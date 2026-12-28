@@ -1,0 +1,285 @@
+{
+ "rev": 1,
+ "updated": "2026-12-28T12:00:00Z",
+ "categories": [
+  {
+   "id": "bedroom",
+   "label": "غرف نوم"
+  },
+  {
+   "id": "living",
+   "label": "انتريهات"
+  },
+  {
+   "id": "dining",
+   "label": "سفرة"
+  },
+  {
+   "id": "kids",
+   "label": "أوض أطفال"
+  }
+ ],
+ "products": [
+  {
+   "id": "b1",
+   "n": "غرفة نوم كلاسيك كاملة",
+   "d": "سرير ١٨٠ + كومودينو + بنش. خشب زان ودهان لاكيه.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-1.jpg"
+   ]
+  },
+  {
+   "id": "b2",
+   "n": "غرفة نوم مودرن بمرآة",
+   "d": "سرير ١٦٠ + ٢ كومودينو + تسريحة بمرآة. ألوان هادية.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-2.jpg"
+   ]
+  },
+  {
+   "id": "b3",
+   "n": "غرفة نوم رمادي مطفي",
+   "d": "سرير ١٨٠ + دولاب + تسريحة، تشطيب مطفي.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-3.jpg"
+   ]
+  },
+  {
+   "id": "b4",
+   "n": "سرير كينج منجّد",
+   "d": "سرير ١٨٠ منجّد بدفّات عالية + ٢ كومودينو.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-4.jpg"
+   ]
+  },
+  {
+   "id": "b5",
+   "n": "غرفة نوم خشب زان",
+   "d": "سرير ١٨٠ + تسريحة + ٢ كومودينو + بنش.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-5.jpg"
+   ]
+  },
+  {
+   "id": "b6",
+   "n": "سرير منخفض مودرن",
+   "d": "سرير ١٦٠ بتصميم منخفض وقاعدة خشب.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-6.jpg"
+   ]
+  },
+  {
+   "id": "b7",
+   "n": "دولاب جرار + سرير",
+   "d": "دولاب ٦ ضلفة جرار بأبواب مرايا + سرير ١٦٠.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-7.jpg"
+   ]
+  },
+  {
+   "id": "l1",
+   "n": "انتريه كلاسيك كامل",
+   "d": "انتريه ٧ قطع خشب متين، قماش مخمل وتشطيب فاخر.",
+   "cat": "living",
+   "tag": "انتريهات",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-1.jpg"
+   ]
+  },
+  {
+   "id": "l2",
+   "n": "انتريه مودرن ٦ قطع",
+   "d": "ركنة + ٢ فوتيه + طربيزة، قماش قابل للتنظيف.",
+   "cat": "living",
+   "tag": "انتريهات",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-2.jpg"
+   ]
+  },
+  {
+   "id": "l3",
+   "n": "ركنة بكونسول ووحدة تلفزيون",
+   "d": "ركنة ٥ مقاعد + كونسول خشب بنفس التشطيب.",
+   "cat": "living",
+   "tag": "انتريهات",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-3.jpg"
+   ]
+  },
+  {
+   "id": "l4",
+   "n": "فوتيه جلد طبيعي",
+   "d": "كرسي جلد طبيعي بإطار خشب زان.",
+   "cat": "living",
+   "tag": "انتريهات",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-4.jpg"
+   ]
+  },
+  {
+   "id": "l5",
+   "n": "وحدة انتريه منفصلة",
+   "d": "تقدر تزوّد قطعة أو أكتر على انتريهك بنفس القماش.",
+   "cat": "living",
+   "tag": "انتريهات",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-5.jpg"
+   ]
+  },
+  {
+   "id": "l6",
+   "n": "انتريه رمادي ٧ قطع",
+   "d": "قماش رمادي فاتح + طربيزة رخام صناعي.",
+   "cat": "living",
+   "tag": "انتريهات",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-6.jpg"
+   ]
+  },
+  {
+   "id": "d1",
+   "n": "سفرة خشب ٨ أفراد",
+   "d": "طربيزة خشب زان + ٨ كراسي منجّدة.",
+   "cat": "dining",
+   "tag": "سفرة",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/dining-1.jpg"
+   ]
+  },
+  {
+   "id": "d2",
+   "n": "سفرة مودرن مستديرة",
+   "d": "طربيزة دايرية ٦ أفراد + كراسي خشب فاتح.",
+   "cat": "dining",
+   "tag": "سفرة",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/dining-2.jpg"
+   ]
+  },
+  {
+   "id": "d3",
+   "n": "كراسي سفرة جلد",
+   "d": "٤ كراسي جلد بإطار خشب — تُباع كطقم.",
+   "cat": "dining",
+   "tag": "سفرة",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/dining-3.jpg"
+   ]
+  },
+  {
+   "id": "d4",
+   "n": "سفرة ١٢ فرد",
+   "d": "طربيزة كبيرة ١٢ فرد لتجمعات البيت.",
+   "cat": "dining",
+   "tag": "سفرة",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/dining-4.jpg"
+   ]
+  },
+  {
+   "id": "k1",
+   "n": "غرفة أطفال سرير دورين",
+   "d": "سرير دورين + كومودينو أدراج + رفوف.",
+   "cat": "kids",
+   "tag": "أوض أطفال",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/kids-1.jpg"
+   ]
+  },
+  {
+   "id": "k2",
+   "n": "غرفة أطفال سرير + مكتب",
+   "d": "سرير دورين + مكتب مذاكرة + دولاب.",
+   "cat": "kids",
+   "tag": "أوض أطفال",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/kids-2.jpg"
+   ]
+  },
+  {
+   "id": "k3",
+   "n": "غرفة بيبي كاملة",
+   "d": "سرير بيبي + كومودينة تغيير + دولاب صغير.",
+   "cat": "kids",
+   "tag": "أوض أطفال",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/kids-3.jpg"
+   ]
+  },
+  {
+   "id": "k4",
+   "n": "مكتب ورفوف أطفال",
+   "d": "مكتب على المقاس + رفوف حائط بألوان.",
+   "cat": "kids",
+   "tag": "أوض أطفال",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/kids-4.jpg"
+   ]
+  }
+ ],
+ "gallery": [
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-1.jpg",
+   "cap": "انتريه كلاسيك — معرض المحبة"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-1.jpg",
+   "cap": "غرفة نوم كلاسيك كاملة"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/craft-1.jpg",
+   "cap": "شغل الورشة — تشكيل الخشب"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/dining-1.jpg",
+   "cap": "سفرة خشب ٨ أفراد"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-5.jpg",
+   "cap": "غرفة نوم خشب زان"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-2.jpg",
+   "cap": "انتريه مودرن ٦ قطع"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/kids-1.jpg",
+   "cap": "غرفة أطفال سرير دورين"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/craft-2.jpg",
+   "cap": "تجميع وتشطيب في الورشة"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/dining-2.jpg",
+   "cap": "سفرة مودرن مستديرة"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/living-4.jpg",
+   "cap": "فوتيه جلد طبيعي"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-3.jpg",
+   "cap": "غرفة نوم رمادي مطفي"
+  },
+  {
+   "src": "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/craft-3.jpg",
+   "cap": "ورشة المحبة للأثاث"
+  }
+ ],
+ "videos": []
+}
