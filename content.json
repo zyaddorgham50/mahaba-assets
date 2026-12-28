@@ -1,6 +1,6 @@
 {
- "rev": 9,
- "updated": "2026-12-28T12:53:49.877Z",
+ "rev": 10,
+ "updated": "2026-12-28T12:53:53.897Z",
  "categories": [
   {
    "id": "bedroom",
@@ -20,16 +20,6 @@
   }
  ],
  "products": [
-  {
-   "id": "b1",
-   "n": "تجربة - غرفة نوم أطفال (بعد التعديل)",
-   "d": "سرير ١٨٠ + كومودينو + بنش. خشب زان ودهان لاكيه.",
-   "cat": "bedroom",
-   "tag": "غرف نوم",
-   "imgs": [
-    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-1.jpg"
-   ]
-  },
   {
    "id": "b2",
    "n": "غرفة نوم مودرن بمرآة",
