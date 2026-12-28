@@ -1,6 +1,6 @@
 {
- "rev": 7,
- "updated": "2026-12-28T12:53:32.842Z",
+ "rev": 8,
+ "updated": "2026-12-28T12:53:43.462Z",
  "categories": [
   {
    "id": "bedroom",
@@ -281,5 +281,11 @@
    "cap": "ورشة المحبة للأثاث"
   }
  ],
- "videos": []
+ "videos": [
+  {
+   "src": "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/v/my7a395zghxd6.mp4",
+   "poster": "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7a395zghxd6.jpg",
+   "title": "جولة في معرض المحبة"
+  }
+ ]
 }
