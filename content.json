@@ -1,6 +1,6 @@
 {
- "rev": 22,
- "updated": "2026-12-28T13:06:21.350Z",
+ "rev": 23,
+ "updated": "2026-12-28T13:09:31.400Z",
  "categories": [
   {
    "id": "bedroom",
@@ -20,6 +20,45 @@
   }
  ],
  "products": [
+  {
+   "id": "pmy7anmo8ph0ws",
+   "n": "تجربة - ٣٠ صورة",
+   "d": "منتج تجريبي لاختبار رفع ٣٠ صورة مرة واحدة.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amlmilhnh0.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7ammtxs3gpk.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amo06ed5k0.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amp46ygg3h.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amqc1vhcr3.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amrizg1q4o.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amsnxalo19.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amu1yxt7oj.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amv8tqczqa.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amwi1ad62f.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amxoh1kvfu.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7amyvpyl88q.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an01ah6y7n.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an157paugv.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an2emofpad.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an3iy99oej.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an4phlv62v.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an5y992sln.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an74cxkjkc.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an8i1efs31.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7an9osettz4.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7anawvcxq5d.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7anc38wsd1t.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7and96emas6.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7anefh0z2c3.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7anfneyumdu.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7angy6ps7vg.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7anii6mg4xt.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7anjw4ca3uq.jpg",
+    "https://raw.githubusercontent.com/zyaddorgham50/mahaba-assets/main/u/my7anl4ofxvbk.jpg"
+   ]
+  },
   {
    "id": "b1",
    "n": "غرفة نوم كلاسيك كاملة",
