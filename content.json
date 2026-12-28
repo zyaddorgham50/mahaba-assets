@@ -1,5 +1,5 @@
 {
- "rev": 10,
+ "rev": 11,
  "updated": "2026-12-28T12:53:53.897Z",
  "categories": [
   {
@@ -20,6 +20,16 @@
   }
  ],
  "products": [
+  {
+   "id": "b1",
+   "n": "غرفة نوم كلاسيك كاملة",
+   "d": "سرير ١٨٠ + كومودينو + بنش. خشب زان ودهان لاكيه.",
+   "cat": "bedroom",
+   "tag": "غرف نوم",
+   "imgs": [
+    "https://zyaddorgham50.github.io/demos/mahaba-furniture-mahalla/media/bedroom-1.jpg"
+   ]
+  },
   {
    "id": "b2",
    "n": "غرفة نوم مودرن بمرآة",
